@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Event Reminder Project</string>
+    <string name="event_title_hint">Event Title</string>
+    <string name="event_date_hint">Event Date (YYYY-MM-DD)</string>
+    <string name="event_time_hint">Event Time (HH:MM)</string>
+    <string name="event_description_hint">Event Description</string>
+    <string name="save_event">Save Event</string>
+    <string name="title">title</string>
+</resources>
